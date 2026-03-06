@@ -1,0 +1,87 @@
+body{
+    margin: 0px;
+}
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+.producto{
+    margin: 5px;
+    background-color: rgb(114, 147, 160);
+    border-radius: 5px;
+    width: 300px;
+    height: 300px;
+    float: left;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.producto img{
+    border-radius:5px ;
+    width: 100%;
+    height: 100%;
+}
+.producto:hover {
+    transform: scale(1.05);
+}
+
+section{
+    background-color: rgb(160, 164, 184);
+    display:flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.info{
+    width: 300px;
+    height: 300px;
+    border-radius: 5px 5px 0px 0px;
+    background-color: rgba(216, 221, 239, 0.818);
+    position: absolute;
+    padding: 10px;
+    top: 250px;
+    transition: 0.3s;
+    text-align: center;
+    cursor: alias;
+    /* display: none; */
+}
+.info:hover{
+    width: 300px;
+    height: 300px;
+    padding: 10px;
+    background-color: rgba(59, 113, 78, 0.752) ;
+    position: absolute;
+    top: 10px;
+    /* display: none; */
+}
+.producto:first-child{
+    box-shadow: 5px 6px 11px 0px rgba(205, 158, 55, 1);
+}
+header{
+    padding: 5px;
+    background-color: rgb(33, 209, 159);
+}
+nav,footer{
+    padding: 5px;
+    background-color: rgb(69, 182, 156);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.optnv{
+    border:2px rgb(7, 93, 73);
+    background-color: transparent;
+    height: 30px;
+    width: fit-content;
+    transition: 0.5s;
+    margin: 0px 5px 0px 5px;
+    cursor: pointer;
+}
+.optnv:hover{
+    margin: 0px 8px 0px 8px;
+    background-color: darkorange;
+}
